@@ -1,0 +1,12 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "DFG2_Banking_Reference_Cleanup",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {},
+  "connections": [],
+  "allowNativeQueries": false
+}

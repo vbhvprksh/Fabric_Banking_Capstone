@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "DFG2_Banking_Reference_Cleanup"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "baea0b39-e619-ad89-4907-73e94f98c58a"
+  }
+}

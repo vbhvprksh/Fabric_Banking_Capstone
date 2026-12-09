@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "PL_Banking_Transform_Model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5bf47fe9-e8de-931d-4b0f-354c31882584"
+  }
+}

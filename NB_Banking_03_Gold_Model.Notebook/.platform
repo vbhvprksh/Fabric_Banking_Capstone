@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "NB_Banking_03_Gold_Model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1696fc21-8b42-9d71-4bb4-6a53badcacb6"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "PL_Banking_Ingest_Raw"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f6d8903c-0142-ac46-4738-d27db4779053"
+  }
+}

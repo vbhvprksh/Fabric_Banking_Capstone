@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "Git transfer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "46a684b0-abcf-9d3b-4f3c-2af2f66ceb6b"
+  }
+}

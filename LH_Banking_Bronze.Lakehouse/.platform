@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "LH_Banking_Bronze"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "321373a3-02af-a6c0-4eff-3442cb71a7d4"
+  }
+}

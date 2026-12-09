@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "WH_Banking_SQL_Serving",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d3c13c1b-727c-b022-4035-2e9105fecfed"
+  }
+}
