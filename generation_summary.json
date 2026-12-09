@@ -1,0 +1,16 @@
+{
+  "seed": 20221225,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "consolidated_transaction_csv_bytes": 1074882607,
+  "transaction_source_base_rows": 4390272,
+  "transaction_injected_duplicate_and_conflict_rows": 5444,
+  "transaction_source_files": 16,
+  "source_file_count": 33,
+  "target_gib": 1.0,
+  "warning": "All records are synthetic. Duplicates, nulls and invalid values are intentional."
+}
